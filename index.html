@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sumit Kumar Jangir | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo"><span class="logo-text">SKJ</span></div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home"  class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#education" class="nav-link">Education</a></li>
+      <li><a href="#certifications" class="nav-link">Certifications</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Sumit Kumar <span class="highlight">Jangir</span></h1>
+        <div class="hero-roles">
+          <span class="role-prefix">I'm a </span>
+          <span id="typed"></span><span class="cursor">|</span>
+        </div>
+        <p class="hero-description">BCA Student &nbsp;|&nbsp; Cloud Computing &amp; DevOps Enthusiast &nbsp;|&nbsp; AWS Practitioner</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Hire Me</a>
+          <a href="#about"   class="btn btn-outline"><i class="fas fa-user"></i> About Me</a>
+        </div>
+        <div class="hero-social">
+          <a href="https://github.com/sumitkjangir78-lgtm" target="_blank" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/sumit-kumar-jangir-1941233a7" target="_blank" class="social-icon" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:sumitkjangir78@gmail.com" class="social-icon" title="Email"><i class="fas fa-envelope"></i></a>
+          <a href="tel:+917688876665" class="social-icon" title="Phone"><i class="fas fa-phone"></i></a>
+        </div>
+      </div>
+      <div class="hero-avatar">
+        <div class="avatar-ring">
+          <div class="avatar-inner"><i class="fas fa-user-circle avatar-icon"></i></div>
+        </div>
+        <div class="floating-badge badge-aws"><i class="fab fa-aws"></i> AWS</div>
+        <div class="floating-badge badge-linux"><i class="fab fa-linux"></i> Linux</div>
+        <div class="floating-badge badge-cloud"><i class="fas fa-cloud"></i> Cloud</div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <i class="fas fa-chevron-down bounce"></i>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">About <span class="highlight">Me</span></h2>
+        <p class="section-subtitle">Get to know me better</p>
+      </div>
+      <div class="about-content">
+        <div class="about-image">
+          <div class="image-box"><i class="fas fa-user-tie about-icon"></i></div>
+          <div class="experience-card"><span class="exp-number">22</span><span class="exp-label">Years Old</span></div>
+        </div>
+        <div class="about-text">
+          <h3>Who Am I?</h3>
+          <p>I'm <strong>Sumit Kumar Jangir</strong>, a passionate Computer Science student pursuing <strong>BCA (6th Semester)</strong> from <strong>Maharishi Dayanand Saraswati University (MDSU), Ajmer, Rajasthan</strong>.</p>
+          <p>Alongside my degree, I'm training in <strong>Cloud Computing with DevOps</strong> at <strong>Ducat School of AI</strong>, building hands-on expertise in Networking, Linux, and AWS cloud services.</p>
+          <p>I enjoy solving real-world problems through technology and I'm always keen to expand my knowledge in the cloud and DevOps space.</p>
+          <div class="about-info">
+            <div class="info-item"><i class="fas fa-calendar-alt"></i><div><span class="info-label">Date of Birth</span><span class="info-value">03 August 2004</span></div></div>
+            <div class="info-item"><i class="fas fa-map-marker-alt"></i><div><span class="info-label">Location</span><span class="info-value">Rajasthan, India</span></div></div>
+            <div class="info-item"><i class="fas fa-envelope"></i><div><span class="info-label">Email</span><span class="info-value">sumitkjangir78@gmail.com</span></div></div>
+            <div class="info-item"><i class="fas fa-phone"></i><div><span class="info-label">Phone</span><span class="info-value">+91 7688876665</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section section-dark" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+        <p class="section-subtitle">Technologies &amp; tools I work with</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category reveal">
+          <h3 class="category-title"><i class="fab fa-aws"></i> AWS Services</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fas fa-server"></i> EC2</span>
+            <span class="skill-tag"><i class="fas fa-network-wired"></i> VPC</span>
+            <span class="skill-tag"><i class="fas fa-shield-alt"></i> IAM</span>
+            <span class="skill-tag"><i class="fas fa-hdd"></i> EFS</span>
+            <span class="skill-tag"><i class="fas fa-database"></i> RDS</span>
+            <span class="skill-tag"><i class="fas fa-box"></i> S3</span>
+            <span class="skill-tag"><i class="fas fa-balance-scale"></i> ELB</span>
+            <span class="skill-tag"><i class="fas fa-expand-arrows-alt"></i> Auto Scaling</span>
+            <span class="skill-tag"><i class="fas fa-route"></i> Route 53</span>
+            <span class="skill-tag"><i class="fas fa-bolt"></i> Lambda</span>
+            <span class="skill-tag"><i class="fas fa-eye"></i> CloudWatch</span>
+            <span class="skill-tag"><i class="fas fa-lock"></i> Security Groups</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h3 class="category-title"><i class="fab fa-linux"></i> Linux &amp; Networking</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fab fa-linux"></i> Linux CLI</span>
+            <span class="skill-tag"><i class="fas fa-terminal"></i> Bash Scripting</span>
+            <span class="skill-tag"><i class="fas fa-network-wired"></i> TCP/IP</span>
+            <span class="skill-tag"><i class="fas fa-sitemap"></i> DNS &amp; DHCP</span>
+            <span class="skill-tag"><i class="fas fa-fire-alt"></i> Firewall</span>
+            <span class="skill-tag"><i class="fas fa-exchange-alt"></i> Subnetting</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h3 class="category-title"><i class="fas fa-code"></i> Programming &amp; Web</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fab fa-html5"></i> HTML5</span>
+            <span class="skill-tag"><i class="fab fa-css3-alt"></i> CSS3</span>
+            <span class="skill-tag"><i class="fab fa-js-square"></i> JavaScript</span>
+            <span class="skill-tag"><i class="fab fa-python"></i> Python (Basics)</span>
+            <span class="skill-tag"><i class="fas fa-database"></i> SQL</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h3 class="category-title"><i class="fas fa-tools"></i> DevOps Tools</h3>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fab fa-git-alt"></i> Git</span>
+            <span class="skill-tag"><i class="fab fa-github"></i> GitHub</span>
+            <span class="skill-tag"><i class="fas fa-infinity"></i> CI/CD Basics</span>
+            <span class="skill-tag"><i class="fab fa-docker"></i> Docker (Basics)</span>
+            <span class="skill-tag"><i class="fas fa-cogs"></i> DevOps Practices</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">My <span class="highlight">Education</span></h2>
+        <p class="section-subtitle">Academic journey so far</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="timeline-content">
+            <div class="timeline-badge">2022 – Present</div>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <h4>Maharishi Dayanand Saraswati University (MDSU), Ajmer</h4>
+            <p>Currently in 6th Semester. Studying Data Structures, DBMS, Operating Systems, Web Technologies, and Software Engineering.</p>
+            <div class="timeline-tags"><span>BCA</span><span>6th Sem</span><span>MDSU</span></div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-icon"><i class="fas fa-cloud"></i></div>
+          <div class="timeline-content">
+            <div class="timeline-badge">2024 – Present</div>
+            <h3>Cloud Computing with DevOps</h3>
+            <h4>Ducat School of AI, India</h4>
+            <p>Intensive training covering Networking, Linux administration, and in-depth AWS services — EC2, VPC, IAM, EFS, S3, RDS, ELB, Route 53, Lambda, CloudWatch, and more.</p>
+            <div class="timeline-tags"><span>AWS</span><span>DevOps</span><span>Linux</span><span>Networking</span></div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-icon"><i class="fas fa-school"></i></div>
+          <div class="timeline-content">
+            <div class="timeline-badge">Completed 2022</div>
+            <h3>12th Standard (Higher Secondary)</h3>
+            <h4>Rajasthan Board of Secondary Education (RBSE)</h4>
+            <p>Successfully completed 12th grade, building a strong foundation in logical and analytical thinking.</p>
+            <div class="timeline-tags"><span>12th Pass</span><span>RBSE</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section class="section section-dark" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Certifications &amp; <span class="highlight">Achievements</span></h2>
+        <p class="section-subtitle">Learning never stops</p>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card reveal">
+          <div class="cert-icon"><i class="fab fa-aws"></i></div>
+          <h3>AWS Cloud Practitioner</h3>
+          <p>Foundational understanding of AWS Cloud services, infrastructure, pricing, and support models.</p>
+          <span class="cert-badge">AWS</span>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-icon"><i class="fas fa-network-wired"></i></div>
+          <h3>Networking Fundamentals</h3>
+          <p>OSI model, TCP/IP, DNS, DHCP, subnetting, routing, switching, and firewall management.</p>
+          <span class="cert-badge">Networking</span>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-icon"><i class="fab fa-linux"></i></div>
+          <h3>Linux System Administration</h3>
+          <p>User management, file permissions, process management, and bash shell scripting.</p>
+          <span class="cert-badge">Linux</span>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+          <h3>Cloud Computing with DevOps</h3>
+          <p>Comprehensive program at Ducat School of AI covering cloud architecture, CI/CD pipelines, and DevOps culture.</p>
+          <span class="cert-badge">DevOps</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+        <p class="section-subtitle">Let's connect and build something great</p>
+      </div>
+      <div class="contact-content">
+        <div class="contact-info">
+          <div class="contact-card">
+            <a href="mailto:sumitkjangir78@gmail.com" class="contact-item" target="_blank">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-details"><span class="contact-label">Email</span><span class="contact-value">sumitkjangir78@gmail.com</span></div>
+            </a>
+            <a href="tel:+917688876665" class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div class="contact-details"><span class="contact-label">Phone</span><span class="contact-value">+91 7688876665</span></div>
+            </a>
+            <a href="https://www.linkedin.com/in/sumit-kumar-jangir-1941233a7" target="_blank" class="contact-item">
+              <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div class="contact-details"><span class="contact-label">LinkedIn</span><span class="contact-value">Sumit Kumar Jangir</span></div>
+            </a>
+            <a href="https://github.com/sumitkjangir78-lgtm" target="_blank" class="contact-item">
+              <div class="contact-icon"><i class="fab fa-github"></i></div>
+              <div class="contact-details"><span class="contact-label">GitHub</span><span class="contact-value">sumitkjangir78-lgtm</span></div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrapper">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <input type="text" id="fname" placeholder="Your Name" required />
+              <label for="fname">Your Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="femail" placeholder="Your Email" required />
+              <label for="femail">Your Email</label>
+            </div>
+            <div class="form-group">
+              <input type="text" id="fsubject" placeholder="Subject" required />
+              <label for="fsubject">Subject</label>
+            </div>
+            <div class="form-group">
+              <textarea id="fmessage" rows="5" placeholder="Your Message" required></textarea>
+              <label for="fmessage">Your Message</label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <div id="form-msg" class="form-msg"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">Designed &amp; Built with <i class="fas fa-heart" style="color:#e94560;"></i> by <span class="highlight">Sumit Kumar Jangir</span></p>
+      <p class="footer-copy">&copy; 2024 Sumit Kumar Jangir. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
